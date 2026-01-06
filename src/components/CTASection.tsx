@@ -9,7 +9,7 @@ export default function CTASection() {
                     Ready to Prevent the Next Infrastructure Failure?
                 </h2>
                 <p className="text-xl text-cyan-50 mb-8 max-w-3xl mx-auto leading-relaxed">
-                    Join over 100 cities worldwide using Sentryx to monitor critical infrastructure
+                    Join over 100 cities worldwide using Sentrya Technology to monitor critical infrastructure
                     and prevent disasters before they happen.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -45,3 +45,4 @@ export default function CTASection() {
         </section>
     );
 }
+

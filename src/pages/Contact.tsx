@@ -34,21 +34,21 @@ export default function Contact() {
             address: '123 Innovation Drive, Suite 400',
             location: 'San Francisco, CA 94105',
             phone: '+1 (415) 555-0123',
-            email: 'sf@sentryx.ai'
+            email: 'sf@Sentrya Technology.ai'
         },
         {
             city: 'New York',
             address: '456 Tech Avenue, Floor 12',
             location: 'New York, NY 10013',
             phone: '+1 (212) 555-0456',
-            email: 'ny@sentryx.ai'
+            email: 'ny@Sentrya Technology.ai'
         },
         {
             city: 'London',
             address: '789 Innovation Street',
             location: 'London, EC2A 4BX, UK',
             phone: '+44 20 7123 4567',
-            email: 'london@sentryx.ai'
+            email: 'london@Sentrya Technology.ai'
         }
     ];
 
@@ -62,7 +62,7 @@ export default function Contact() {
                     </h1>
                     <p className="text-xl text-gray-700 max-w-3xl mx-auto leading-relaxed">
                         Ready to transform your infrastructure monitoring? Get in touch with our team
-                        and discover how Sentryx can help protect your critical assets.
+                        and discover how Sentrya Technology can help protect your critical assets.
                     </p>
                 </div>
             </section>
@@ -205,8 +205,8 @@ export default function Contact() {
                                         </div>
                                         <div>
                                             <h3 className="font-bold mb-1">Email Us</h3>
-                                            <p className="text-gray-600">contact@sentryx.ai</p>
-                                            <p className="text-gray-600">support@sentryx.ai</p>
+                                            <p className="text-gray-600">contact@Sentrya Technology.ai</p>
+                                            <p className="text-gray-600">support@Sentrya Technology.ai</p>
                                         </div>
                                     </div>
 
@@ -216,7 +216,7 @@ export default function Contact() {
                                         </div>
                                         <div>
                                             <h3 className="font-bold mb-1">Call Us</h3>
-                                            <p className="text-gray-600">+1 (800) SENTRYX</p>
+                                            <p className="text-gray-600">+1 (800) Sentrya Technology</p>
                                             <p className="text-gray-600 text-sm">Mon-Fri, 9am-6pm PST</p>
                                         </div>
                                     </div>
@@ -265,3 +265,4 @@ export default function Contact() {
         </div>
     );
 }
+

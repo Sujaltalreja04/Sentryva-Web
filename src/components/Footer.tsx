@@ -35,7 +35,7 @@ export default function Footer() {
     { icon: <Linkedin className="w-5 h-5" />, url: '#', name: 'LinkedIn' },
     { icon: <Twitter className="w-5 h-5" />, url: '#', name: 'Twitter' },
     { icon: <Github className="w-5 h-5" />, url: '#', name: 'GitHub' },
-    { icon: <Mail className="w-5 h-5" />, url: 'mailto:contact@sentryx.ai', name: 'Email' }
+    { icon: <Mail className="w-5 h-5" />, url: 'mailto:contact@Sentrya Technology.ai', name: 'Email' }
   ];
 
   return (
@@ -45,7 +45,7 @@ export default function Footer() {
           {/* Brand Section */}
           <div className="lg:col-span-2">
             <Link to="/" className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-green-400 inline-block mb-4">
-              Sentryx
+              Sentrya Technology
             </Link>
             <p className="text-gray-400 mb-6 leading-relaxed">
               AI-powered infrastructure monitoring that prevents disasters before they happen.
@@ -138,7 +138,7 @@ export default function Footer() {
         <div className="border-t border-gray-800 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-gray-400 text-sm">
-              © {currentYear} Sentryx AI. All rights reserved.
+              © {currentYear} Sentrya Technology AI. All rights reserved.
             </p>
             <div className="flex items-center gap-6 text-sm text-gray-400">
               <span className="flex items-center gap-2">
@@ -153,3 +153,4 @@ export default function Footer() {
     </footer>
   );
 }
+

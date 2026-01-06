@@ -23,7 +23,7 @@ export default function Header() {
     <header className="border-b-4 border-cyan-400 bg-white dark:bg-gray-900 sticky top-0 z-50 shadow-md transition-colors">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         <Link to="/" className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-green-600 hover:from-cyan-700 hover:to-green-700 transition-all">
-          Sentryx
+          Sentrya Technology
         </Link>
 
         <nav className="hidden lg:flex items-center gap-6">
@@ -88,3 +88,4 @@ export default function Header() {
     </header>
   );
 }
+

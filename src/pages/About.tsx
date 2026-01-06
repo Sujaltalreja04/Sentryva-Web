@@ -52,7 +52,7 @@ export default function About() {
     ];
 
     const milestones = [
-        { year: '2021', event: 'Sentryx Founded', description: 'Started with a vision to transform infrastructure monitoring' },
+        { year: '2021', event: 'Sentrya Technology Founded', description: 'Started with a vision to transform infrastructure monitoring' },
         { year: '2022', event: 'Microsoft Imagine Cup Winner', description: 'Recognized for innovative AI solution' },
         { year: '2023', event: 'Series A Funding', description: 'Raised $15M to scale operations' },
         { year: '2024', event: '100+ Cities Deployed', description: 'Monitoring critical infrastructure worldwide' },
@@ -67,7 +67,7 @@ export default function About() {
                         Building the Future of<br />Infrastructure Safety
                     </h1>
                     <p className="text-xl text-gray-700 max-w-3xl leading-relaxed">
-                        Sentryx combines artificial intelligence, computer vision, and infrastructure expertise
+                        Sentrya Technology combines artificial intelligence, computer vision, and infrastructure expertise
                         to create predictive monitoring systems that save lives and resources.
                     </p>
                 </div>
@@ -99,7 +99,7 @@ export default function About() {
                             <h2 className="text-4xl font-serif font-bold mb-6">Our Story</h2>
                             <div className="space-y-4 text-gray-700 leading-relaxed">
                                 <p>
-                                    Sentryx was born from a simple observation: infrastructure failures are preventable.
+                                    Sentrya Technology was born from a simple observation: infrastructure failures are preventable.
                                     After witnessing the devastating consequences of a bridge collapse in 2020, our founders
                                     realized that existing monitoring methods were reactive, not predictive.
                                 </p>
@@ -109,7 +109,7 @@ export default function About() {
                                     before they become catastrophic.
                                 </p>
                                 <p>
-                                    Today, Sentryx monitors critical infrastructure in over 100 cities worldwide, preventing
+                                    Today, Sentrya Technology monitors critical infrastructure in over 100 cities worldwide, preventing
                                     disasters and saving lives every single day. Our AI has analyzed millions of images,
                                     detected thousands of defects, and helped cities prioritize repairs before failures occur.
                                 </p>
@@ -183,3 +183,4 @@ export default function About() {
         </div>
     );
 }
+

@@ -13,18 +13,18 @@ interface SEOProps {
 }
 
 export default function SEO({
-    title = 'Sentryx - AI-Powered Infrastructure Monitoring & Defect Detection',
-    description = 'Sentryx uses advanced AI and computer vision to monitor roads, bridges, and critical infrastructure. Detect defects early, reduce maintenance costs by 78%, and prevent disasters. Trusted by 100+ cities worldwide.',
-    keywords = 'Sentryx, AI infrastructure monitoring, defect detection, road monitoring, bridge inspection, CNN model, computer vision, predictive maintenance, smart city, infrastructure AI, automated inspection, deep learning infrastructure, Sentryx AI, infrastructure condition monitoring',
-    image = 'https://sentryx.com/og-image.jpg',
-    url = 'https://sentryx.com',
+    title = 'Sentrya Technology - AI-Powered Infrastructure Monitoring & Defect Detection',
+    description = 'Sentrya Technology uses advanced AI and computer vision to monitor roads, bridges, and critical infrastructure. Detect defects early, reduce maintenance costs by 78%, and prevent disasters. Trusted by 100+ cities worldwide.',
+    keywords = 'Sentrya Technology, AI infrastructure monitoring, defect detection, road monitoring, bridge inspection, CNN model, computer vision, predictive maintenance, smart city, infrastructure AI, automated inspection, deep learning infrastructure, Sentrya Technology AI, infrastructure condition monitoring',
+    image = 'https://sentryva-technology.com/og-image.jpg',
+    url = 'https://sentryva-technology.com',
     type = 'website',
-    author = 'Sentryx Team',
+    author = 'Sentrya Technology Team',
     publishedTime,
     modifiedTime
 }: SEOProps) {
-    const siteName = 'Sentryx';
-    const twitterHandle = '@Sentryx';
+    const siteName = 'Sentrya Technology';
+    const twitterHandle = '@SentryaTech';
 
     return (
         <Helmet>
@@ -36,9 +36,9 @@ export default function SEO({
             <meta name="author" content={author} />
             <link rel="canonical" href={url} />
 
-            {/* Sentryx Branding */}
-            <meta name="application-name" content="Sentryx" />
-            <meta name="apple-mobile-web-app-title" content="Sentryx" />
+            {/* Sentrya Technology Branding */}
+            <meta name="application-name" content="Sentrya Technology" />
+            <meta name="apple-mobile-web-app-title" content="Sentrya Technology" />
 
             {/* Open Graph / Facebook */}
             <meta property="og:type" content={type} />
@@ -84,8 +84,8 @@ export default function SEO({
             <meta name="geo.placename" content="United States" />
 
             {/* Brand Protection */}
-            <meta name="copyright" content="© 2026 Sentryx. All rights reserved." />
-            <meta name="trademark" content="Sentryx™" />
+            <meta name="copyright" content="© 2026 Sentrya Technology. All rights reserved." />
+            <meta name="trademark" content="Sentrya Technology™" />
 
             {/* Performance */}
             <meta httpEquiv="x-dns-prefetch-control" content="on" />
@@ -100,74 +100,75 @@ export default function SEO({
 // Pre-configured SEO for different pages
 export const HomePageSEO = () => (
     <SEO
-        title="Sentryx - AI Infrastructure Monitoring | Detect Defects Before They Become Disasters"
-        description="Sentryx revolutionizes infrastructure monitoring with AI-powered defect detection. Monitor roads, bridges, and critical infrastructure 24/7. Reduce maintenance costs by 78%. Trusted by 100+ cities worldwide. Try our free demo today!"
-        keywords="Sentryx, Sentryx AI, infrastructure monitoring, AI defect detection, road monitoring AI, bridge inspection, predictive maintenance, smart city infrastructure, automated infrastructure inspection, Sentryx platform, infrastructure AI solution"
-        url="https://sentryx.com"
+        title="Sentrya Technology - AI Infrastructure Monitoring | Detect Defects Before They Become Disasters"
+        description="Sentrya Technology revolutionizes infrastructure monitoring with AI-powered defect detection. Monitor roads, bridges, and critical infrastructure 24/7. Reduce maintenance costs by 78%. Trusted by 100+ cities worldwide. Try our free demo today!"
+        keywords="Sentrya Technology, Sentrya Technology AI, infrastructure monitoring, AI defect detection, road monitoring AI, bridge inspection, predictive maintenance, smart city infrastructure, automated infrastructure inspection, Sentrya Technology platform, infrastructure AI solution"
+        url="https://sentryva-technology.com"
     />
 );
 
 export const DemoPageSEO = () => (
     <SEO
-        title="Sentryx AI Demo - Try Infrastructure Defect Detection Free | Sentryx"
-        description="Experience Sentryx AI-powered infrastructure detection. Upload images of roads, bridges, or infrastructure and see real-time defect analysis. Free demo with instant results. No signup required."
-        keywords="Sentryx demo, AI demo, infrastructure detection demo, free AI analysis, Sentryx trial, test infrastructure AI, Sentryx free demo"
-        url="https://sentryx.com/demo"
+        title="Sentrya Technology AI Demo - Try Infrastructure Defect Detection Free | Sentrya Technology"
+        description="Experience Sentrya Technology AI-powered infrastructure detection. Upload images of roads, bridges, or infrastructure and see real-time defect analysis. Free demo with instant results. No signup required."
+        keywords="Sentrya Technology demo, AI demo, infrastructure detection demo, free AI analysis, Sentrya Technology trial, test infrastructure AI, Sentrya Technology free demo"
+        url="https://sentryva-technology.com/demo"
         type="website"
     />
 );
 
 export const PricingPageSEO = () => (
     <SEO
-        title="Sentryx Pricing - Affordable AI Infrastructure Monitoring Plans | Sentryx"
-        description="Sentryx pricing plans for every organization. From small cities to large enterprises. Flexible pricing, powerful AI. Start free, scale as you grow. See ROI in weeks, not months."
-        keywords="Sentryx pricing, infrastructure monitoring cost, AI monitoring pricing, Sentryx plans, infrastructure AI cost, Sentryx subscription"
-        url="https://sentryx.com/pricing"
+        title="Sentrya Technology Pricing - Affordable AI Infrastructure Monitoring Plans | Sentrya Technology"
+        description="Sentrya Technology pricing plans for every organization. From small cities to large enterprises. Flexible pricing, powerful AI. Start free, scale as you grow. See ROI in weeks, not months."
+        keywords="Sentrya Technology pricing, infrastructure monitoring cost, AI monitoring pricing, Sentrya Technology plans, infrastructure AI cost, Sentrya Technology subscription"
+        url="https://sentryva-technology.com/pricing"
     />
 );
 
 export const BlogPageSEO = () => (
     <SEO
-        title="Sentryx Blog - Infrastructure AI Insights & Case Studies | Sentryx"
-        description="Latest insights on AI infrastructure monitoring from Sentryx. Case studies, technical deep-dives, industry trends, and success stories. Learn how cities save millions with Sentryx."
-        keywords="Sentryx blog, infrastructure AI blog, smart city insights, Sentryx case studies, infrastructure monitoring articles, Sentryx news"
-        url="https://sentryx.com/blog"
+        title="Sentrya Technology Blog - Infrastructure AI Insights & Case Studies | Sentrya Technology"
+        description="Latest insights on AI infrastructure monitoring from Sentrya Technology. Case studies, technical deep-dives, industry trends, and success stories. Learn how cities save millions with Sentrya Technology."
+        keywords="Sentrya Technology blog, infrastructure AI blog, smart city insights, Sentrya Technology case studies, infrastructure monitoring articles, Sentrya Technology news"
+        url="https://sentryva-technology.com/blog"
         type="website"
     />
 );
 
 export const AboutPageSEO = () => (
     <SEO
-        title="About Sentryx - Leading AI Infrastructure Monitoring Company | Sentryx"
-        description="Sentryx is pioneering AI-powered infrastructure monitoring. Our mission: prevent disasters, save lives, and build smarter cities. Meet our team of AI experts and infrastructure specialists."
-        keywords="About Sentryx, Sentryx company, infrastructure AI company, Sentryx team, Sentryx mission, who is Sentryx"
-        url="https://sentryx.com/about"
+        title="About Sentrya Technology - Leading AI Infrastructure Monitoring Company | Sentrya Technology"
+        description="Sentrya Technology is pioneering AI-powered infrastructure monitoring. Our mission: prevent disasters, save lives, and build smarter cities. Meet our team of AI experts and infrastructure specialists."
+        keywords="About Sentrya Technology, Sentrya Technology company, infrastructure AI company, Sentrya Technology team, Sentrya Technology mission, who is Sentrya Technology"
+        url="https://sentryva-technology.com/about"
     />
 );
 
 export const ContactPageSEO = () => (
     <SEO
-        title="Contact Sentryx - Get Started with AI Infrastructure Monitoring | Sentryx"
-        description="Contact Sentryx for a personalized demo, pricing information, or partnership opportunities. Our team responds within 24 hours. Start monitoring your infrastructure today."
-        keywords="Contact Sentryx, Sentryx support, Sentryx demo request, Sentryx sales, get Sentryx, Sentryx contact"
-        url="https://sentryx.com/contact"
+        title="Contact Sentrya Technology - Get Started with AI Infrastructure Monitoring | Sentrya Technology"
+        description="Contact Sentrya Technology for a personalized demo, pricing information, or partnership opportunities. Our team responds within 24 hours. Start monitoring your infrastructure today."
+        keywords="Contact Sentrya Technology, Sentrya Technology support, Sentrya Technology demo request, Sentrya Technology sales, get Sentrya Technology, Sentrya Technology contact"
+        url="https://sentryva-technology.com/contact"
     />
 );
 
 export const SolutionsPageSEO = () => (
     <SEO
-        title="Sentryx Solutions - AI Monitoring for Every Infrastructure Type | Sentryx"
-        description="Sentryx AI solutions for roads, bridges, airports, railways, utilities, and smart cities. Industry-specific monitoring tailored to your needs. Proven results across 6 sectors."
-        keywords="Sentryx solutions, infrastructure solutions, road monitoring, bridge monitoring, airport infrastructure, railway monitoring, utility monitoring, smart city solutions, Sentryx industries"
-        url="https://sentryx.com/solutions"
+        title="Sentrya Technology Solutions - AI Monitoring for Every Infrastructure Type | Sentrya Technology"
+        description="Sentrya Technology AI solutions for roads, bridges, airports, railways, utilities, and smart cities. Industry-specific monitoring tailored to your needs. Proven results across 6 sectors."
+        keywords="Sentrya Technology solutions, infrastructure solutions, road monitoring, bridge monitoring, airport infrastructure, railway monitoring, utility monitoring, smart city solutions, Sentrya Technology industries"
+        url="https://sentryva-technology.com/solutions"
     />
 );
 
 export const DashboardPageSEO = () => (
     <SEO
-        title="Sentryx Dashboard - Real-Time Infrastructure Analytics | Sentryx"
-        description="Access your Sentryx dashboard for real-time infrastructure monitoring, defect alerts, analytics, and reports. Monitor all your assets from one powerful platform."
-        keywords="Sentryx dashboard, infrastructure dashboard, monitoring platform, Sentryx analytics, infrastructure reports, Sentryx platform"
-        url="https://sentryx.com/dashboard"
+        title="Sentrya Technology Dashboard - Real-Time Infrastructure Analytics | Sentrya Technology"
+        description="Access your Sentrya Technology dashboard for real-time infrastructure monitoring, defect alerts, analytics, and reports. Monitor all your assets from one powerful platform."
+        keywords="Sentrya Technology dashboard, infrastructure dashboard, monitoring platform, Sentrya Technology analytics, infrastructure reports, Sentrya Technology platform"
+        url="https://sentryva-technology.com/dashboard"
     />
 );
+

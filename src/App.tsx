@@ -9,6 +9,7 @@ import Pricing from './pages/Pricing';
 import Contact from './pages/Contact';
 import Blog from './pages/Blog';
 import Dashboard from './pages/Dashboard';
+import Demo from './pages/Demo';
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
               <Route path="/pricing" element={<Pricing />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/blog" element={<Blog />} />
+              <Route path="/demo" element={<Demo />} />
               <Route path="/dashboard" element={<Dashboard />} />
             </Routes>
           </main>
@@ -35,6 +37,7 @@ function App() {
 }
 
 export default App;
+
 
 
 

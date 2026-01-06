@@ -158,7 +158,7 @@ export default function Solutions() {
                         Ready to Transform Your Infrastructure Monitoring?
                     </h2>
                     <p className="text-xl text-gray-300 mb-8">
-                        Join 100+ cities and organizations already using Sentryx to prevent infrastructure failures.
+                        Join 100+ cities and organizations already using Sentrya Technology to prevent infrastructure failures.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <Link
@@ -179,3 +179,4 @@ export default function Solutions() {
         </div>
     );
 }
+

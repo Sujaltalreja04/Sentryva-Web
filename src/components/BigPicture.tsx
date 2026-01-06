@@ -53,7 +53,7 @@ export default function BigPicture() {
         </div>
 
         <div className="border-t-4 border-cyan-400 pt-12">
-          <h3 className="text-3xl md:text-4xl font-serif font-bold text-center mb-2">Why Choose Sentryx?</h3>
+          <h3 className="text-3xl md:text-4xl font-serif font-bold text-center mb-2">Why Choose Sentrya Technology?</h3>
           <p className="text-gray-600 text-center mb-8">Detect structural defects during construction using computer vision before failures occur.</p>
           <div className="flex justify-center">
             <button className="bg-green-700 hover:bg-green-800 text-white px-6 py-2 rounded text-sm font-medium transition">
@@ -65,3 +65,4 @@ export default function BigPicture() {
     </section>
   );
 }
+

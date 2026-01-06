@@ -247,7 +247,7 @@ export default function Pricing() {
                             Contact Sales
                         </Link>
                         <a
-                            href="mailto:sales@sentryx.ai"
+                            href="mailto:sales@Sentrya Technology.ai"
                             className="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-bold hover:bg-white hover:text-cyan-600 transition-colors"
                         >
                             Email Us
@@ -258,3 +258,4 @@ export default function Pricing() {
         </div>
     );
 }
+

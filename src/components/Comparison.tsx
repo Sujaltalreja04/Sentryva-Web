@@ -20,13 +20,13 @@ export default function Comparison() {
   return (
     <section className="bg-white py-16 md:py-24 border-b-4 border-cyan-400">
       <div className="max-w-6xl mx-auto px-6">
-        <h2 className="text-3xl md:text-4xl font-serif font-bold mb-12 text-center">SENTRYX</h2>
+        <h2 className="text-3xl md:text-4xl font-serif font-bold mb-12 text-center">Sentrya Technology</h2>
 
         <div className="overflow-x-auto">
           <table className="w-full">
             <thead>
               <tr className="border-b-2 border-gray-300">
-                <th className="text-left py-4 px-4 font-semibold text-gray-900">SENTRYX</th>
+                <th className="text-left py-4 px-4 font-semibold text-gray-900">Sentrya Technology</th>
                 <th className="text-center py-4 px-4 font-semibold text-gray-900">Barely Systems</th>
                 <th className="text-center py-4 px-4 font-semibold text-gray-900">DronesDeploy</th>
               </tr>
@@ -58,3 +58,4 @@ export default function Comparison() {
     </section>
   );
 }
+

@@ -22,7 +22,7 @@ export default function Blog() {
         {
             id: 2,
             title: 'Case Study: Reducing Road Maintenance Costs by 78%',
-            excerpt: 'Learn how the City of San Diego transformed their infrastructure monitoring and achieved massive cost savings with Sentryx AI.',
+            excerpt: 'Learn how the City of San Diego transformed their infrastructure monitoring and achieved massive cost savings with Sentrya Technology AI.',
             image: 'https://images.pexels.com/photos/210182/pexels-photo-210182.jpeg?auto=compress&cs=tinysrgb&w=800',
             category: 'Case Study',
             author: 'Michael Rodriguez',
@@ -92,15 +92,15 @@ export default function Blog() {
     const blogListSchema = {
         "@context": "https://schema.org",
         "@type": "Blog",
-        "name": "Sentryx Blog",
-        "description": "Latest insights on AI infrastructure monitoring, case studies, and industry trends from Sentryx",
-        "url": "https://sentryx.com/blog",
+        "name": "Sentrya Technology Blog",
+        "description": "Latest insights on AI infrastructure monitoring, case studies, and industry trends from Sentrya Technology",
+        "url": "https://Sentrya Technology.com/blog",
         "publisher": {
             "@type": "Organization",
-            "name": "Sentryx",
+            "name": "Sentrya Technology",
             "logo": {
                 "@type": "ImageObject",
-                "url": "https://sentryx.com/logo.png"
+                "url": "https://Sentrya Technology.com/logo.png"
             }
         },
         "blogPost": blogPosts.map(post => ({
@@ -117,18 +117,18 @@ export default function Blog() {
             },
             "publisher": {
                 "@type": "Organization",
-                "name": "Sentryx",
+                "name": "Sentrya Technology",
                 "logo": {
                     "@type": "ImageObject",
-                    "url": "https://sentryx.com/logo.png"
+                    "url": "https://Sentrya Technology.com/logo.png"
                 }
             },
             "mainEntityOfPage": {
                 "@type": "WebPage",
-                "@id": `https://sentryx.com/blog/${post.id}`
+                "@id": `https://Sentrya Technology.com/blog/${post.id}`
             },
             "articleSection": post.category,
-            "keywords": `Sentryx, ${post.category}, AI infrastructure monitoring, ${post.title}`,
+            "keywords": `Sentrya Technology, ${post.category}, AI infrastructure monitoring, ${post.title}`,
             "wordCount": parseInt(post.readTime) * 200, // Approximate
             "timeRequired": post.readTime
         }))
@@ -145,15 +145,15 @@ export default function Blog() {
         <div className="min-h-screen bg-white dark:bg-gray-900 relative">
             {/* SEO & Schema.org Structured Data */}
             <Helmet>
-                <title>Sentryx Blog - AI Infrastructure Monitoring Insights & Case Studies</title>
-                <meta name="description" content="Latest insights on AI infrastructure monitoring from Sentryx. Case studies, technical deep-dives, industry trends, and success stories. Learn how cities save millions with Sentryx." />
-                <meta name="keywords" content="Sentryx blog, infrastructure AI blog, smart city insights, Sentryx case studies, infrastructure monitoring articles, AI infrastructure news, Sentryx insights" />
-                <link rel="canonical" href="https://sentryx.com/blog" />
+                <title>Sentrya Technology Blog - AI Infrastructure Monitoring Insights & Case Studies</title>
+                <meta name="description" content="Latest insights on AI infrastructure monitoring from Sentrya Technology. Case studies, technical deep-dives, industry trends, and success stories. Learn how cities save millions with Sentrya Technology." />
+                <meta name="keywords" content="Sentrya Technology blog, infrastructure AI blog, smart city insights, Sentrya Technology case studies, infrastructure monitoring articles, AI infrastructure news, Sentrya Technology insights" />
+                <link rel="canonical" href="https://Sentrya Technology.com/blog" />
 
                 {/* Open Graph */}
-                <meta property="og:title" content="Sentryx Blog - AI Infrastructure Insights" />
+                <meta property="og:title" content="Sentrya Technology Blog - AI Infrastructure Insights" />
                 <meta property="og:description" content="Latest insights, case studies, and trends in AI-powered infrastructure monitoring" />
-                <meta property="og:url" content="https://sentryx.com/blog" />
+                <meta property="og:url" content="https://Sentrya Technology.com/blog" />
                 <meta property="og:type" content="website" />
 
                 {/* Schema.org Structured Data */}
@@ -329,3 +329,4 @@ export default function Blog() {
         </div>
     );
 }
+

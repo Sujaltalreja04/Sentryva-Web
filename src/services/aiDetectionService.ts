@@ -169,3 +169,4 @@ class InfrastructureDetectionService {
 
 // Export singleton instance
 export const aiDetectionService = new InfrastructureDetectionService();
+

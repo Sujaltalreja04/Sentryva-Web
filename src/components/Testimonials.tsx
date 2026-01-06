@@ -7,7 +7,7 @@ export default function Testimonials() {
             role: 'Director of Public Works',
             company: 'City of San Diego',
             image: 'https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400',
-            quote: 'Sentryx has transformed how we manage our road infrastructure. We\'ve reduced inspection costs by 78% while improving our response time to critical issues.',
+            quote: 'Sentrya Technology has transformed how we manage our road infrastructure. We\'ve reduced inspection costs by 78% while improving our response time to critical issues.',
             rating: 5
         },
         {
@@ -34,7 +34,7 @@ export default function Testimonials() {
                 <div className="text-center mb-16">
                     <h2 className="text-4xl font-serif font-bold mb-4">Trusted by Infrastructure Leaders</h2>
                     <p className="text-gray-600 max-w-2xl mx-auto">
-                        See what our clients say about transforming their infrastructure monitoring with Sentryx
+                        See what our clients say about transforming their infrastructure monitoring with Sentrya Technology
                     </p>
                 </div>
 
@@ -94,3 +94,4 @@ export default function Testimonials() {
         </section>
     );
 }
+

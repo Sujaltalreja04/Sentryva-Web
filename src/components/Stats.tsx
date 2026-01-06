@@ -2,7 +2,7 @@ import { useState } from 'react';
 
 export default function Stats() {
   const [chartData] = useState({
-    sentryx: 85,
+    'Sentrya Technology': 85,
     existing: 35
   });
 
@@ -51,7 +51,7 @@ export default function Stats() {
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Detection Accuracy</h3>
               <p className="text-gray-600 text-sm mb-4">
-                Sentryx: 95% increase in rapid detection vs Traditional / Existing Systems 80% accuracy with human inputs, Sentryx precision reduces missed defects during construction.
+                Sentrya Technology: 95% increase in rapid detection vs Traditional / Existing Systems 80% accuracy with human inputs, Sentrya Technology precision reduces missed defects during construction.
               </p>
               <p className="text-xs text-gray-500">Market Share Services, Other Agencies</p>
             </div>
@@ -59,21 +59,21 @@ export default function Stats() {
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Time Taken to Detect Defects</h3>
               <p className="text-gray-600 text-sm mb-4">
-                Sentryx: 2-5 minutes (real-time detection) vs Existing Systems: 2-7 days (manual or periodic inspections). Sentryx identifies defects days after they appear. Sentryx identifies issues within seconds of manual observation.
+                Sentrya Technology: 2-5 minutes (real-time detection) vs Existing Systems: 2-7 days (manual or periodic inspections). Sentrya Technology identifies defects days after they appear. Sentrya Technology identifies issues within seconds of manual observation.
               </p>
             </div>
 
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Workforce Impact & Coverage</h3>
               <p className="text-gray-600 text-sm mb-4">
-                Existing Projects: Require 200-400 workers per project for inspections. Sentryx streamlines operations and reduces project duration reducing manual inspections, Sentryx enhances safety and efficiency to large infrastructure projects.
+                Existing Projects: Require 200-400 workers per project for inspections. Sentrya Technology streamlines operations and reduces project duration reducing manual inspections, Sentrya Technology enhances safety and efficiency to large infrastructure projects.
               </p>
             </div>
 
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Productivity Improvement (%)</h3>
               <p className="text-gray-600 text-sm">
-                Sentryx: 85% increase in productivity vs Existing Systems: 15% increase in productivity compared to traditional approaches.
+                Sentrya Technology: 85% increase in productivity vs Existing Systems: 15% increase in productivity compared to traditional approaches.
               </p>
             </div>
           </div>
@@ -86,7 +86,7 @@ export default function Stats() {
               <div className="space-y-4">
                 <div>
                   <div className="flex justify-between items-center mb-2">
-                    <span className="text-sm text-gray-700">Sentryx</span>
+                    <span className="text-sm text-gray-700">Sentrya Technology</span>
                     <span className="text-sm font-bold text-gray-900">85%</span>
                   </div>
                   <div className="w-full bg-gray-200 rounded-full h-8">
@@ -119,7 +119,7 @@ export default function Stats() {
             <p className="text-lg md:text-xl font-serif italic text-gray-900 mb-6">
               "Centrix turns construction sites into self-inspecting systems, using AI vision to catch structural defects the moment they appear. We don't wait for infrastructure to fail — we stop failure before it's built."
             </p>
-            <p className="text-sm font-semibold text-gray-900">— TEAM SENTRYX</p>
+            <p className="text-sm font-semibold text-gray-900">— TEAM Sentrya Technology</p>
             <p className="text-xs text-gray-600">Head of Data</p>
           </blockquote>
         </div>
@@ -127,3 +127,4 @@ export default function Stats() {
     </section>
   );
 }
+
