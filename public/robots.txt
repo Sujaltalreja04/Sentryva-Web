@@ -5,7 +5,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://sentryx.com/sitemap.xml
+Sitemap: https://sentryx-web.vercel.app/sitemap.xml
 
 # Crawl-delay (be nice to our servers)
 Crawl-delay: 1
@@ -52,4 +52,4 @@ User-agent: WhatsApp
 Allow: /
 
 # Host (preferred domain)
-Host: https://sentryx.com
+Host: https://sentryx-web.vercel.app
